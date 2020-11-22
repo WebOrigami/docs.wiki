@@ -1,3 +1,3 @@
 Content goes here...
 
-[Mathematical Foundation](Mathmematical Foundation)
+[Mathematical Foundation](Mathmematical%20Foundation)
